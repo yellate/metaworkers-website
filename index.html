@@ -1,0 +1,323 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metaworkers.AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#FFF8EE;
+    color:#1f2937;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:white;
+    box-shadow:0 2px 12px rgba(0,0,0,0.08);
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.7rem;
+    font-weight:700;
+    color:#6366F1;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#374151;
+    font-weight:500;
+    height:42px;
+    display:flex;
+    align-items:center;
+}
+
+.signup-btn{
+    background:#6366F1;
+    color:white !important;
+    padding:0 22px;
+    border-radius:25px;
+}
+
+.signup-btn:hover{
+    background:#4f46e5;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 8%;
+    background:linear-gradient(
+        135deg,
+        #FFF8EE 0%,
+        #FDF2F8 50%,
+        #EEF6FF 100%
+    );
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.hero span{
+    color:#6366F1;
+}
+
+.hero p{
+    color:#6B7280;
+    font-size:1.2rem;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:30px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#6366F1;
+    color:white;
+}
+
+.btn-secondary{
+    border:2px solid #6366F1;
+    color:#6366F1;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* ABOUT */
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    color:#4B5563;
+}
+
+/* FEATURES */
+
+.features-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#6366F1;
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#6B7280;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Metaworkers.AI
+</div>
+
+<div class="nav-links">
+
+<a href="metaworkers_landing.html">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#features">Features</a>
+
+<a href="#" class="signup-btn">Sign Up</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+AI Support Workers That
+<span>Remember Every Customer</span>
+</h1>
+
+<p>
+Automating customer support for retail and ecommerce with governed AI memory,
+personalized experiences, and compliant operations.
+</p>
+
+<a href="#" class="btn btn-primary">
+Request Demo
+</a>
+
+<a href="#about" class="btn btn-secondary">
+Learn More
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">
+About Metaworkers.AI
+</h2>
+
+<div class="about">
+
+Metaworkers.AI builds AI Support Workers that resolve customer issues while remembering customer history, preferences, loyalty status and previous interactions.
+
+Unlike traditional chatbots, our workers use governed memory to provide personalized, compliant and intelligent customer experiences across every channel.
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2 class="section-title">
+Features
+</h2>
+
+<div class="features-grid">
+
+<div class="card">
+<h3>🧠 Lifetime Customer Memory</h3>
+<p>Remembers customer history, orders and preferences.</p>
+</div>
+
+<div class="card">
+<h3>📞 Omnichannel Support</h3>
+<p>Works across chat, email, voice and social media.</p>
+</div>
+
+<div class="card">
+<h3>🎯 Personalization</h3>
+<p>Provides intelligent recommendations and responses.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Compliance & Governance</h3>
+<p>Built-in retention, deletion and audit controls.</p>
+</div>
+
+<div class="card">
+<h3>⚡ AI Automation</h3>
+<p>Handles refunds, returns and operational workflows.</p>
+</div>
+
+<div class="card">
+<h3>🏢 Enterprise Ready</h3>
+<p>Secure architecture built for modern retail businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Metaworkers.AI. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+```
